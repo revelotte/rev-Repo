@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "203517283263",
+    "firebase_url": "https://solarfishfeeder-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "solarfishfeeder",
+    "storage_bucket": "solarfishfeeder.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:203517283263:android:f276a3709e51c690b9ef0a",
+        "android_client_info": {
+          "package_name": "com.example.solar_fish_feeder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7Gz7ARaFMTFq6RFvDJZmMpYr5Ub1sFhw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
